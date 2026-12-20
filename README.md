@@ -1,0 +1,6 @@
+# Hammock Duty, Zero Departures
+[![Bounty](https://make.fun/badge/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df.svg)](https://make.fun/bounty/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df)
+[![Rank](https://make.fun/badge/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df/vansouthrace/reindeer-nap-dec20/rank.svg)](https://make.fun/bounty/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df)
+[![Reward](https://make.fun/badge/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df/vansouthrace/reindeer-nap-dec20/reward.svg)](https://make.fun/bounty/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df)
+
+A wordless 1024x1024 PNG drawn entirely with the Python standard library: Santa's reindeer is fast asleep in a hammock strung between the chimney and the loaded sleigh, Santa's own hat pulled down as a nightcap, one harness strap on and the rein dangling unhitched in the snow. Below him, a hatless Santa taps his foot with a pocket watch out while an alarm clock rings to no effect and the loose rein trails across the rooftop snow. The picture is rasterized by a small hand-rolled canvas (scanline ellipses, polygons, thick lines, gradients) at 2x resolution, box-downscaled for anti-aliasing, and encoded as PNG with zlib and struct, no image libraries involved.
